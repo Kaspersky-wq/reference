@@ -1,0 +1,6 @@
+openclaw skills install @gtht-tech/lingxi-researchreport-skill
+openclaw skills install @gtht-tech/lingxi-smartstockselection-skill
+openclaw skills install @gtht-tech/lingxi-financialsearch-skill
+openclaw skills install @gtht-tech/lingxi-watchlist-skill
+openclaw skills install @gtht-tech/lingxi-realtimemarketdata-skill
+openclaw skills install @gtht-tech/lingxi-ranklist-skill
